@@ -1,0 +1,11 @@
+# Reference: dependencies installed in the Colab notebook (Cell 1)
+# These are NOT needed on the dashboard machine.
+torch>=2.6.0
+torch-geometric>=2.7.0
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pyngrok>=7.2.0
+wandb>=0.18.0
+nest-asyncio>=1.6.0
+trimesh>=4.4.0
+pandas>=2.2.0
